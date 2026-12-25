@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I build AI products and backend systems, and contribute to <a href="https://github.com/opencost/opencost/pulls?q=is%3Apr+author%3AKush172005+is%3Amerged"><b>OpenCost</b></a>.<br />
+  Love to build AI workflows and backend systems, also contributing to <a href="https://github.com/opencost/opencost/pulls?q=is%3Apr+author%3AKush172005+is%3Amerged"><b>OpenCost</b></a>.<br />
   Final-year CS student at <b>Newton School of Technology</b>
 </p>
 
