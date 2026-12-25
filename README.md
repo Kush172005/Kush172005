@@ -67,7 +67,7 @@ Passionate about building software that solves real-world problems.
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Kush172005&theme=github-compact&color=2563EB&line=2563EB&point=2563EB&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kush172005&theme=github-compact&color=2563EB&line=2563EB&point=2563EB&hide_border=true"
   />
 </div>
 
