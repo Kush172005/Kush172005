@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/midnight.svg" alt="Kush Agarwal · Software engineer building AI products and contributing to open source" />
+  <img width="100%" src="https://github.com/Kush172005/Kush172005/raw/929937faf464aecf58f9022b83da1a3fde6426ee/assets/midnight.svg" alt="Kush Agarwal · Software engineer building AI products and contributing to open source" />
 </p>
 
 <p align="center">
